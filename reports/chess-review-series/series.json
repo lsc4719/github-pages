@@ -1,0 +1,25 @@
+{
+  "title": "내 체스, 한 장면씩",
+  "player": "lsc4719",
+  "platform": "Chess.com",
+  "timezone": "Asia/Seoul",
+  "cadence": null,
+  "issues": [
+    {
+      "number": 1,
+      "date": "2026-11-29",
+      "slug": "chess-opening-repair",
+      "title": "폰이 겹친 순간, 진짜로 놓친 것",
+      "path": "../chess-opening-repair/",
+      "game_ids": [
+        "188284335094",
+        "188287926734"
+      ],
+      "focus": [
+        "교환 뒤 사라지는 수비",
+        "상대의 체크를 먼저 확인"
+      ],
+      "reviewed_scope": "이 대화에서 확인한 최근 대국의 두 장면. 전체 빈도 분석 아님."
+    }
+  ]
+}

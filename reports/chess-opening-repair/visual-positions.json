@@ -1,0 +1,26 @@
+[
+  {
+    "id": "defender-before",
+    "fen": "r2k3r/pppbbppp/2n2n2/1B2p1B1/4P3/2N2N2/PPP2PPP/2KR3R b - - 5 9"
+  },
+  {
+    "id": "defender-after",
+    "fen": "r2k3r/2pbbppp/p1p2n2/4N1B1/4P3/2N5/PPP2PPP/2KR3R b - - 0 11"
+  },
+  {
+    "id": "queen-before",
+    "fen": "r1b1k2r/pp1p1ppp/2n1pb2/8/2Q1P3/2NB1N2/PqP2PPP/1R2K2R b Kkq - 1 10"
+  },
+  {
+    "id": "queen-after",
+    "fen": "r1b1k2r/pp1p1ppp/2n1pb2/8/2Q1P3/2qB1N2/P1P2PPP/1R2K2R w Kkq - 0 11"
+  },
+  {
+    "id": "queen-end",
+    "fen": "r1b1k2r/pp1p1ppp/2n1p3/8/4P3/2bB1N2/P1P2PPP/1R2K2R w Kkq - 0 12"
+  },
+  {
+    "id": "defender-better",
+    "fen": "r2k3r/ppp2ppp/2bb1n2/4p1B1/4P3/2N2N2/PPP2PPP/2KR3R w - - 0 11"
+  }
+]
