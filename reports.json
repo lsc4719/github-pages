@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-opening-repair",
+      "title": "더블폰보다 먼저 볼 것 — lsc4719의 오프닝 복기",
+      "summary": "최근 실전 세 장면으로 익히는 체크, 교환 뒤 수비, 열린 파일. 실제 체스판과 대안 수순, 짧은 연습 문제.",
+      "date": "2026-11-29",
+      "path": "./reports/chess-opening-repair/"
+    },
+    {
       "slug": "modern-art-deep-reading-01",
       "title": "현대미술 깊이 읽기 01 — 입문에서 만난 다섯 작품",
       "summary": "뒤샹·코수스·오노 요코·백남준·곤살레스토레스: 제작 배경, 예술사적 의미, 해석의 쟁점을 작품별로 깊이 읽습니다.",
