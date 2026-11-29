@@ -3,7 +3,15 @@
   "player": "lsc4719",
   "platform": "Chess.com",
   "timezone": "Asia/Seoul",
-  "cadence": null,
+  "cadence": {
+    "frequency": "daily",
+    "time_of_day": "evening",
+    "approximate_local_time": "19:00",
+    "timezone": "Asia/Seoul",
+    "timing_mode": "flexible_schedule",
+    "first_run": "2026-11-30T19:00:00+09:00",
+    "skip_when_no_new_games": true
+  },
   "issues": [
     {
       "number": 1,
