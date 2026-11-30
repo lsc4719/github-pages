@@ -2,8 +2,8 @@
   "reports": [
     {
       "slug": "chess-review-002-open-file",
-      "title": "내 체스, 한 장면씩 02 — 폰이 잡은 나이트, 열린 퀸의 길",
-      "summary": "나이트를 잡은 폰이 떠난 뒤 두 퀸 사이에 열린 길을 실제 대국으로 살펴봅니다.",
+      "title": "내 체스, 한 장면씩 02 — 나이트를 잡고 퀸을 잃었다",
+      "summary": "폰으로 나이트를 잡았다가 퀸을 잃은 대국을 복기합니다.",
       "date": "2026-11-30",
       "path": "./reports/chess-review-002-open-file/"
     },
