@@ -2,21 +2,21 @@
   "reports": [
     {
       "slug": "chess-review-002-open-file",
-      "title": "내 체스, 한 장면씩 02 — 나이트를 잡고 퀸을 잃었다",
+      "title": "체스 대국 복기 02 — 나이트를 잡고 퀸을 잃었다",
       "summary": "폰으로 나이트를 잡았다가 퀸을 잃은 대국을 복기합니다.",
       "date": "2026-11-30",
       "path": "./reports/chess-review-002-open-file/"
     },
     {
       "slug": "chess-review-series",
-      "title": "내 체스, 한 장면씩 — lsc4719 복기 시리즈",
+      "title": "체스 대국 복기 — lsc4719 복기 시리즈",
       "summary": "최근 대국의 핵심 1~2개를 쉬운 말과 체스판으로 짚고, 앞서 본 습관의 변화를 이어서 살펴봅니다.",
       "date": "2026-11-29",
       "path": "./reports/chess-review-series/"
     },
     {
       "slug": "chess-opening-repair",
-      "title": "내 체스, 한 장면씩 01 — 폰이 겹친 순간, 진짜로 놓친 것",
+      "title": "체스 대국 복기 01 — 폰이 겹친 순간, 진짜로 놓친 것",
       "summary": "나이트를 교환한 뒤 혼자 남은 폰, 퀸을 쫓다가 잡힌 말. 실제 체스판 전후 비교로 쉽게 읽는 복기.",
       "date": "2026-11-29",
       "path": "./reports/chess-opening-repair/"
