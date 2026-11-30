@@ -1,0 +1,9 @@
+{
+  "game_url": "https://www.chess.com/game/live/188296842306",
+  "game_end_time": 1795960587,
+  "reviewed_moves": "8.Bxf4 through 10.Qxd8",
+  "before_fen": "rnbqkbnr/ppp2ppp/8/8/2Bp1B2/2N2N2/PPP3PP/R2QK2R b KQkq - 0 8",
+  "after_fen": "rnbqkbnr/ppp2ppp/8/8/2B2B2/2p2N2/PPP3PP/R2QK2R w KQkq - 0 9",
+  "queen_fen": "rnbQ1bnr/ppp2kpp/8/8/5B2/2p2N2/PPP3PP/R3K2R b KQ - 0 10",
+  "validation": "python-chess 1.11.2; legal moves replayed; engine analysis not performed"
+}

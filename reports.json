@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-002-open-file",
+      "title": "내 체스, 한 장면씩 02 — 폰이 잡은 나이트, 열린 퀸의 길",
+      "summary": "나이트를 잡은 폰이 떠난 뒤 두 퀸 사이에 열린 길을 실제 대국으로 살펴봅니다.",
+      "date": "2026-11-30",
+      "path": "./reports/chess-review-002-open-file/"
+    },
+    {
       "slug": "chess-review-series",
       "title": "내 체스, 한 장면씩 — lsc4719 복기 시리즈",
       "summary": "최근 대국의 핵심 1~2개를 쉬운 말과 체스판으로 짚고, 앞서 본 습관의 변화를 이어서 살펴봅니다.",
