@@ -1,0 +1,13 @@
+{
+  "player": "lsc4719",
+  "date_kst": "2026-11-30",
+  "games_checked": 10,
+  "reviewed_game": "https://www.chess.com/game/live/188358754094",
+  "reviewed_moves": "28...Rxe8 29.Ne2 Qxg2#",
+  "positions": {
+    "before": "4r2k/1b3pp1/7p/p1p3q1/PpPp1N2/1P1P3P/3Q1PP1/3R2K1 w - - 0 29",
+    "after": "4r2k/1b3pp1/7p/p1p3q1/PpPp4/1P1P3P/3QNPP1/3R2K1 b - - 1 29",
+    "mate": "4r2k/1b3pp1/7p/p1p5/PpPp4/1P1P3P/3QNPq1/3R2K1 w - - 0 30"
+  },
+  "verification": "python-chess 1.11.2: full game replay, knight and bishop attacks, legal Qxg2 and checkmate; no engine evaluation"
+}

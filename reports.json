@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-003-g2-checkmate",
+      "title": "체스 대국 복기 03 — 상대 나이트가 이동한 뒤 g2에서 체크메이트",
+      "summary": "상대 나이트가 이동한 뒤 퀸과 비숍으로 킹 앞 폰을 공격해 체크메이트한 대국을 살펴봅니다.",
+      "date": "2026-12-01",
+      "path": "./reports/chess-review-003-g2-checkmate/"
+    },
+    {
       "slug": "chess-review-002-open-file",
       "title": "체스 대국 복기 02 — 나이트를 잡고 퀸을 잃었다",
       "summary": "폰으로 나이트를 잡았다가 퀸을 잃은 대국을 복기합니다.",
