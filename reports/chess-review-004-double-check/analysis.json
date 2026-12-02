@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-01",
+  "game_url": "https://www.chess.com/game/live/188445482776",
+  "scope": "8...Nxf3 9.Bg5+ Ke8 10.Rd8#",
+  "positions": {
+    "before": "r1bk2nr/ppp2ppp/8/4p3/1b2P3/2N2n2/PPPB1PPP/2KR1B1R w - - 0 9",
+    "check": "r1bk2nr/ppp2ppp/8/4p1B1/1b2P3/2N2n2/PPP2PPP/2KR1B1R b - - 1 9",
+    "mate": "r1bRk1nr/ppp2ppp/8/4p1B1/1b2P3/2N2n2/PPP2PPP/2K2B1R b - - 3 10"
+  },
+  "checks": [
+    "after Bg5+ both rook and bishop check",
+    "only legal reply Ke8",
+    "after Rd8 checkmate"
+  ],
+  "validation": "python-chess 1.11.2; full game replay and legality verified; no engine evaluation"
+}

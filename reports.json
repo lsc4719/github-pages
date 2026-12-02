@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-004-double-check",
+      "title": "체스 대국 복기 04 — 나이트를 잡은 뒤 두 말에게 동시에 체크를 당했다",
+      "summary": "비숍이 이동하면서 룩과 비숍이 동시에 킹을 공격한 실제 대국을 살펴봅니다.",
+      "date": "2026-12-02",
+      "path": "./reports/chess-review-004-double-check/"
+    },
+    {
       "slug": "chess-review-003-g2-checkmate",
       "title": "체스 대국 복기 03 — 상대 나이트가 이동한 뒤 g2에서 체크메이트",
       "summary": "상대 나이트가 이동한 뒤 퀸과 비숍으로 킹 앞 폰을 공격해 체크메이트한 대국을 살펴봅니다.",
