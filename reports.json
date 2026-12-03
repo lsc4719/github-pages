@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-005-attacked-bishop",
+      "title": "체스 대국 복기 05 — 공격받는 비숍을 두고 퀸을 공격했다",
+      "summary": "흑 퀸을 공격하려다 공격받던 비숍을 잃은 대국을 살펴봅니다.",
+      "date": "2026-12-03",
+      "path": "./reports/chess-review-005-attacked-bishop/"
+    },
+    {
       "slug": "chess-review-004-double-check",
       "title": "체스 대국 복기 04 — 나이트를 잡은 뒤 두 말에게 동시에 체크를 당했다",
       "summary": "비숍이 이동하면서 룩과 비숍이 동시에 킹을 공격한 실제 대국을 살펴봅니다.",
