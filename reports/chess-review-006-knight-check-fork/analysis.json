@@ -1,0 +1,15 @@
+{
+  "date_kst": "2026-12-03",
+  "game_url": "https://www.chess.com/game/live/188620031580",
+  "scope": "11...b5 to 14...Bxe7",
+  "positions": {
+    "before": "r1b1kb1r/4qpp1/p2p1n1p/1pp5/2BnPQ2/N1N5/PPP2PPP/R1B2RK1 w kq - 0 12",
+    "fork": "r1b1kb1r/4qpp1/p2p1n1p/1ppN4/2B1PQ2/N7/PPP1nPPP/R1B2RK1 w kq - 2 13",
+    "exchange": "r1b1k2r/4bpp1/p2p1n1p/1pp5/2B1Pn2/N7/PPP2PPP/R1B2R1K w kq - 0 15"
+  },
+  "checks": [
+    "12...Ne2 is check and knight attacks white queen",
+    "full game legal"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-006-knight-check-fork",
+      "title": "체스 대국 복기 06 — 상대 나이트의 체크에 퀸을 잃었다",
+      "summary": "상대 나이트가 체크하면서 퀸도 공격한 대국을 살펴봅니다.",
+      "date": "2026-12-04",
+      "path": "./reports/chess-review-006-knight-check-fork/"
+    },
+    {
       "slug": "chess-review-005-attacked-bishop",
       "title": "체스 대국 복기 05 — 공격받는 비숍을 두고 퀸을 공격했다",
       "summary": "흑 퀸을 공격하려다 공격받던 비숍을 잃은 대국을 살펴봅니다.",
