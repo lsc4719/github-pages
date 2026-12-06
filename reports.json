@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-007-knight-rook-fork",
+      "title": "체스 대국 복기 07 — 나이트의 체크로 룩을 잃었다",
+      "summary": "백 나이트가 흑 킹과 룩을 동시에 공격한 대국과 가능한 대응을 살펴봅니다.",
+      "date": "2026-12-06",
+      "path": "./reports/chess-review-007-knight-rook-fork/"
+    },
+    {
       "slug": "chess-review-006-knight-check-fork",
       "title": "체스 대국 복기 06 — 상대 나이트의 체크에 퀸을 잃었다",
       "summary": "상대 나이트가 체크하면서 퀸도 공격한 대국을 살펴봅니다.",

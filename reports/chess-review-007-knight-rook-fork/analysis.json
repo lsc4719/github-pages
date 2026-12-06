@@ -1,0 +1,17 @@
+{
+  "date_kst": "2026-12-05",
+  "game_url": "https://www.chess.com/game/live/188749749660",
+  "scope": "20.Nb5 to 22.Nxa8; alternative 20...Rc8 21.Nc7+ Rxc7",
+  "positions": {
+    "before": "r3k3/pp1nbrp1/3p2Qp/nN1Pp3/6bN/q3B3/P1P2PPP/1R2R1K1 b - - 9 20",
+    "alternate": "2r1k3/pp1nbrp1/3p2Qp/nN1Pp3/6bN/q3B3/P1P2PPP/1R2R1K1 w - - 10 21",
+    "recapture": "4k3/pprnbrp1/3p2Qp/n2Pp3/6bN/q3B3/P1P2PPP/1R2R1K1 w - - 0 22",
+    "fork": "r3k3/ppNnbrp1/3p2Qp/n2Pp3/q5bN/4B3/P1P2PPP/1R2R1K1 b - - 11 21"
+  },
+  "checks": [
+    "actual full game legal",
+    "21.Nc7+ attacks king e8 and rook a8",
+    "alternative is legal and recaptures the knight"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}
