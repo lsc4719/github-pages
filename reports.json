@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-008-bishop-queen-mate",
+      "title": "체스 대국 복기 08 — 비숍이 지키는 칸에 퀸을 놓아 체크메이트했다",
+      "summary": "백 퀸과 비숍이 함께 흑 킹을 공격해 체크메이트한 대국을 살펴봅니다.",
+      "date": "2026-12-07",
+      "path": "./reports/chess-review-008-bishop-queen-mate/"
+    },
+    {
       "slug": "chess-review-007-knight-rook-fork",
       "title": "체스 대국 복기 07 — 나이트의 체크로 룩을 잃었다",
       "summary": "백 나이트가 흑 킹과 룩을 동시에 공격한 대국과 가능한 대응을 살펴봅니다.",
