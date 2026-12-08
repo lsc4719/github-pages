@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-07",
+  "game_url": "https://www.chess.com/game/live/188958039324",
+  "scope": "20...Qf7 through 22...Rxf7",
+  "positions": {
+    "before": "r1b3n1/2n2q1r/2pBp1k1/p1P2ppp/Pp1P4/3B1N2/1P1Q1PPP/R4RK1 w - - 3 21",
+    "fork": "r1b3n1/2n2q1r/2pBp1k1/p1P1Nppp/Pp1P4/3B4/1P1Q1PPP/R4RK1 b - - 4 21",
+    "recapture": "r1b3n1/2n2r2/2pBpk2/p1P2ppp/Pp1P4/3B4/1P1Q1PPP/R4RK1 w - - 0 23"
+  },
+  "checks": [
+    "full game legal",
+    "21.Ne5+ checks king g6 and attacks queen f7",
+    "after 22.Nxf7 rook recaptures knight"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

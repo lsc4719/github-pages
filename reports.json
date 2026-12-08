@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-009-knight-queen-fork",
+      "title": "체스 대국 복기 09 — 나이트로 체크하면서 퀸을 공격했다",
+      "summary": "나이트로 흑 킹을 체크하면서 퀸도 공격한 대국을 살펴봅니다.",
+      "date": "2026-12-08",
+      "path": "./reports/chess-review-009-knight-queen-fork/"
+    },
+    {
       "slug": "chess-review-008-bishop-queen-mate",
       "title": "체스 대국 복기 08 — 비숍이 지키는 칸에 퀸을 놓아 체크메이트했다",
       "summary": "백 퀸과 비숍이 함께 흑 킹을 공격해 체크메이트한 대국을 살펴봅니다.",
