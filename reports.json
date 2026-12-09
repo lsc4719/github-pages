@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-last-ten-2026-12-08",
+      "title": "최근 10판 체스 복기 — 다음 수를 두기 전에",
+      "summary": "12월 8일 10분 대국 10판의 결정 장면과 대안, 다음 대국에서 확인할 위협을 살펴봅니다.",
+      "date": "2026-12-09",
+      "path": "./reports/chess-last-ten-2026-12-08/"
+    },
+    {
       "slug": "chess-review-009-knight-queen-fork",
       "title": "체스 대국 복기 09 — 나이트로 체크하면서 퀸을 공격했다",
       "summary": "나이트로 흑 킹을 체크하면서 퀸도 공격한 대국을 살펴봅니다.",
