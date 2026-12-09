@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-08",
+  "game_url": "https://www.chess.com/game/live/189046854688",
+  "scope": "15...Rc8 through 18.exd5",
+  "positions": {
+    "before": "2rqk2r/1b1pn1bp/p4pp1/1p1Np3/2P1P3/1P2BN2/1P3PPP/R2Q1RK1 w k - 1 16",
+    "threat": "2rqk2r/1b1p2bp/pB3pp1/1p1np3/2P1P3/1P3N2/1P3PPP/R2Q1RK1 w k - 0 17",
+    "after": "3rk2r/1b1p2bp/p4pp1/1p1Pp3/2P5/1P3N2/1P3PPP/R2Q1RK1 b k - 0 18"
+  },
+  "checks": [
+    "full game legal",
+    "bishop b6 attacks queen d8",
+    "pawn e4 can capture knight d5"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}
