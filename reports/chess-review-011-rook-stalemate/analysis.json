@@ -1,0 +1,17 @@
+{
+  "date_kst": "2026-12-09",
+  "game_url": "https://www.chess.com/game/live/189141619388",
+  "scope": "62...Kf5 through 63...Bxg5",
+  "positions": {
+    "stalemate": "8/8/8/5kbK/8/8/8/8 w - - 0 64",
+    "before": "8/8/6R1/5k1K/5b2/8/8/8 w - - 4 63",
+    "check": "8/8/8/5kRK/5b2/8/8/8 b - - 5 63"
+  },
+  "checks": [
+    "full game legal",
+    "63.Rg5+ is check",
+    "63...Bxg5 yields stalemate: no legal moves and no check",
+    "king f5 controls g4 g5 g6 and bishop g5 controls h4 h6"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

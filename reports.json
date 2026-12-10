@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-011-rook-stalemate",
+      "title": "체스 대국 복기 11 — 룩이 잡힌 뒤 스테일메이트로 무승부가 됐다",
+      "summary": "흑이 백의 마지막 룩을 잡은 뒤 백 킹이 움직일 수 없어 무승부가 된 장면을 살펴봅니다.",
+      "date": "2026-12-10",
+      "path": "./reports/chess-review-011-rook-stalemate/"
+    },
+    {
       "slug": "chess-review-010-bishop-takes-queen",
       "title": "체스 대국 복기 10 — 비숍으로 퀸을 공격하고 나이트를 되잡았다",
       "summary": "상대가 나이트를 잡은 뒤 비숍으로 퀸을 잡고 폰으로 나이트를 되잡은 대국을 살펴봅니다.",
