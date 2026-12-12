@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-together",
+      "title": "lsc4719 × rickywasyoung — 함께하는 체스 훈련",
+      "summary": "전술 문제, 오프닝 연습, 대국 복기와 선수별 성장 기록을 한곳에서 사용합니다.",
+      "date": "2026-12-12",
+      "path": "./reports/chess-together/"
+    },
+    {
       "slug": "chess-review-011-rook-stalemate",
       "title": "체스 대국 복기 11 — 룩이 잡힌 뒤 스테일메이트로 무승부가 됐다",
       "summary": "흑이 백의 마지막 룩을 잡은 뒤 백 킹이 움직일 수 없어 무승부가 된 장면을 살펴봅니다.",
