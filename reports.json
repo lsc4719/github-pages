@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-012-bishop-open-diagonal",
+      "title": "체스 대국 복기 12 — 폰을 옮긴 뒤 비숍에게 룩을 잃었다",
+      "summary": "공격받는 폰을 옮기자 흑 비숍이 백 룩을 잡은 장면을 살펴봅니다.",
+      "date": "2026-12-12",
+      "path": "./reports/chess-review-012-bishop-open-diagonal/"
+    },
+    {
       "slug": "chess-together",
       "title": "lsc4719 × rickywasyoung — 함께하는 체스 훈련",
       "summary": "전술 문제, 오프닝 연습, 대국 복기와 선수별 성장 기록을 한곳에서 사용합니다.",

@@ -1,0 +1,18 @@
+{
+  "date_kst": "2026-12-11",
+  "game_url": "https://www.chess.com/game/live/189321542000",
+  "scope": "23...Rb8 through 24...Bxa1, alternative 24.Ra2",
+  "positions": {
+    "before": "1r2r1k1/3R2pp/p1p1pp2/P1B1b3/4N3/7P/1PP2PP1/R5K1 w - - 4 24",
+    "alternative": "1r2r1k1/3R2pp/p1p1pp2/P1B1b3/4N3/7P/RPP2PP1/6K1 b - - 5 24",
+    "open": "1r2r1k1/3R2pp/p1p1pp2/P1B1b3/1P2N3/7P/2P2PP1/R5K1 b - - 0 24",
+    "capture": "1r2r1k1/3R2pp/p1p1pp2/P1B5/1P2N3/7P/2P2PP1/b5K1 w - - 0 25"
+  },
+  "checks": [
+    "full game legal",
+    "bishop e5 attacks b2 and not a1 before pawn moves",
+    "after b4 bishop e5 attacks a1",
+    "24.Ra2 legal and a2 not attacked immediately"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}
