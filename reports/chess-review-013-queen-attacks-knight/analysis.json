@@ -1,0 +1,18 @@
+{
+  "date_kst": "2026-12-12",
+  "game_url": "https://www.chess.com/game/live/189419638636",
+  "scope": "7.Qd5 Ne7 8.Qxa5; hypothetical 7...c6 8.Qxa5 Qxa5+",
+  "positions": {
+    "before": "r1bqkbnr/ppp3pp/3p4/n2Qp3/4P3/1B3N2/PPP2PPP/RNB1K2R b KQkq - 1 7",
+    "alternative": "r1bqkbnr/pp4pp/2pp4/n2Qp3/4P3/1B3N2/PPP2PPP/RNB1K2R w KQkq - 0 8",
+    "recapture": "r1b1kbnr/pp4pp/2pp4/q3p3/4P3/1B3N2/PPP2PPP/RNB1K2R w KQkq - 0 9",
+    "actual": "r1bqkb1r/ppp1n1pp/3p4/Q3p3/4P3/1B3N2/PPP2PPP/RNB1K2R b KQkq - 0 8"
+  },
+  "checks": [
+    "full game legal",
+    "queen d5 attacks knight a5",
+    "7...c6 attacks queen and opens queen d8 defense of a5",
+    "hypothetical recapture legal"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

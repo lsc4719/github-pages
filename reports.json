@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-013-queen-attacks-knight",
+      "title": "체스 대국 복기 13 — 퀸의 공격을 받은 나이트를 지키지 못했다",
+      "summary": "상대 퀸에게 공격받던 나이트를 잃은 장면과 가능한 대응을 살펴봅니다.",
+      "date": "2026-12-13",
+      "path": "./reports/chess-review-013-queen-attacks-knight/"
+    },
+    {
       "slug": "chess-review-012-bishop-open-diagonal",
       "title": "체스 대국 복기 12 — 폰을 옮긴 뒤 비숍에게 룩을 잃었다",
       "summary": "공격받는 폰을 옮기자 흑 비숍이 백 룩을 잡은 장면을 살펴봅니다.",
