@@ -1,0 +1,15 @@
+{
+  "date_kst": "2026-12-16",
+  "game_url": "https://www.chess.com/game/live/189802186942",
+  "scope": "16.Qe4 Nxc3 17.Qxh7#",
+  "positions": {
+    "before": "r2q1rk1/1p2bppp/p3b3/2p1B3/4Q3/2nB4/PPP2PPP/R4RK1 w - - 0 17",
+    "mate": "r2q1rk1/1p2bppQ/p3b3/2p1B3/8/2nB4/PPP2PPP/R4RK1 b - - 0 17"
+  },
+  "checks": [
+    "full game legal",
+    "17.Qxh7 is checkmate",
+    "bishop d3 protects queen h7 after move"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

@@ -1,0 +1,17 @@
+{
+  "date_kst": "2026-12-13",
+  "game_url": "https://www.chess.com/game/live/189515624490",
+  "scope": "20.Bxe7+ through 22.Rxd8#",
+  "positions": {
+    "before": "r4k1r/1qp1npb1/p3pN1p/1p2P1p1/8/3Q1N2/PPP2PPP/3RR1K1 w - - 0 21",
+    "check": "r2Q1k1r/1qp1npb1/p3pN1p/1p2P1p1/8/5N2/PPP2PPP/3RR1K1 b - - 1 21",
+    "capture": "3r1k1r/1qp1npb1/p3pN1p/1p2P1p1/8/5N2/PPP2PPP/3RR1K1 w - - 0 22",
+    "mate": "3R1k1r/1qp1npb1/p3pN1p/1p2P1p1/8/5N2/PPP2PPP/4R1K1 b - - 0 22"
+  },
+  "checks": [
+    "full game legal",
+    "after 21.Qd8+ only legal response 21...Rxd8",
+    "22.Rxd8 is checkmate"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

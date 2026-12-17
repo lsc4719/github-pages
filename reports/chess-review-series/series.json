@@ -196,6 +196,48 @@
         "상대 퀸이 공격하는 말 확인"
       ],
       "reviewed_scope": "2026-12-12 한국시간 종료 래피드 17판의 결과와 기보 앞부분 확인; 대국 189419638636의 7.Qd5부터 8.Qxa5, 가상 수순 7...c6 8.Qxa5 Qxa5+ 검토. 엔진 분석 없음."
+    },
+    {
+      "number": 14,
+      "date": "2026-12-17",
+      "slug": "chess-review-014-queen-rook-mate",
+      "title": "퀸으로 체크한 뒤 룩으로 체크메이트했다",
+      "path": "../chess-review-014-queen-rook-mate/",
+      "game_ids": [
+        "189515624490"
+      ],
+      "focus": [
+        "룩의 수비를 이용한 퀸 희생과 체크메이트"
+      ],
+      "reviewed_scope": "2026-12-13 한국시간 종료 래피드 19판의 결과와 기보 앞부분 확인; 대국 189515624490의 20.Bxe7+부터 22.Rxd8#까지 상세 검토. 엔진 분석 없음."
+    },
+    {
+      "number": 15,
+      "date": "2026-12-17",
+      "slug": "chess-review-015-check-queen-captured",
+      "title": "퀸으로 체크했지만 룩에게 잡혔다",
+      "path": "../chess-review-015-check-queen-captured/",
+      "game_ids": [
+        "189605123736"
+      ],
+      "focus": [
+        "체크할 때 상대가 공격하는 말을 잡을 수 있는지 확인"
+      ],
+      "reviewed_scope": "2026-12-14 한국시간 종료 래피드 43판의 결과와 10판 기보 확인; 대국 189605123736의 39.Qf3부터 40.Rxh6까지 상세 검토. 엔진 분석 없음."
+    },
+    {
+      "number": 16,
+      "date": "2026-12-17",
+      "slug": "chess-review-016-queen-bishop-mate",
+      "title": "나이트가 잡힌 뒤 퀸과 비숍으로 체크메이트했다",
+      "path": "../chess-review-016-queen-bishop-mate/",
+      "game_ids": [
+        "189802186942"
+      ],
+      "focus": [
+        "되잡기 전 체크메이트 확인"
+      ],
+      "reviewed_scope": "2026-12-16 한국시간 종료 래피드 5판의 결과와 기보 확인; 대국 189802186942의 16.Qe4부터 17.Qxh7#까지 상세 검토. 엔진 분석 없음."
     }
   ]
 }

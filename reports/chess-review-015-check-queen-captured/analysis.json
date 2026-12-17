@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-14",
+  "game_url": "https://www.chess.com/game/live/189605123736",
+  "scope": "39.Qf3 Qh6+ 40.Rxh6",
+  "positions": {
+    "before": "4r1k1/7p/1p3R2/pPp5/P1Pp4/5QPK/7P/2q5 b - - 2 39",
+    "check": "4r1k1/7p/1p3R1q/pPp5/P1Pp4/5QPK/7P/8 w - - 3 40",
+    "capture": "4r1k1/7p/1p5R/pPp5/P1Pp4/5QPK/7P/8 b - - 0 40"
+  },
+  "checks": [
+    "full game legal",
+    "39...Qh6+ checks white king",
+    "40.Rxh6 is legal and captures queen"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

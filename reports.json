@@ -1,6 +1,27 @@
 {
   "reports": [
     {
+      "slug": "chess-review-016-queen-bishop-mate",
+      "title": "체스 대국 복기 16 — 나이트가 잡힌 뒤 퀸과 비숍으로 체크메이트했다",
+      "summary": "나이트를 되잡는 대신 퀸과 비숍으로 체크메이트한 장면을 살펴봅니다.",
+      "date": "2026-12-17",
+      "path": "./reports/chess-review-016-queen-bishop-mate/"
+    },
+    {
+      "slug": "chess-review-015-check-queen-captured",
+      "title": "체스 대국 복기 15 — 퀸으로 체크했지만 룩에게 잡혔다",
+      "summary": "퀸으로 체크한 뒤 상대 룩에게 퀸을 잃은 대국을 살펴봅니다.",
+      "date": "2026-12-17",
+      "path": "./reports/chess-review-015-check-queen-captured/"
+    },
+    {
+      "slug": "chess-review-014-queen-rook-mate",
+      "title": "체스 대국 복기 14 — 퀸으로 체크한 뒤 룩으로 체크메이트했다",
+      "summary": "룩이 지키는 칸에서 퀸으로 체크한 뒤 룩으로 체크메이트한 대국을 살펴봅니다.",
+      "date": "2026-12-17",
+      "path": "./reports/chess-review-014-queen-rook-mate/"
+    },
+    {
       "slug": "chess-review-013-queen-attacks-knight",
       "title": "체스 대국 복기 13 — 퀸의 공격을 받은 나이트를 지키지 못했다",
       "summary": "상대 퀸에게 공격받던 나이트를 잃은 장면과 가능한 대응을 살펴봅니다.",
