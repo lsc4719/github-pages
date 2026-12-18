@@ -1,0 +1,17 @@
+{
+  "date_kst": "2026-12-17",
+  "game_url": "https://www.chess.com/game/live/189832427432",
+  "scope": "29...Rd6 30.h3 Rxe6; alternative 30.Qc4 Rxe6 31.Qxe6",
+  "positions": {
+    "before": "3q2n1/6bk/3rP1pp/8/pP6/P3BN2/2Q2PPP/2R3K1 w - - 1 30",
+    "alternative": "3q2n1/6bk/3rP1pp/8/pPQ5/P3BN2/5PPP/2R3K1 b - - 2 30",
+    "recapture": "3q2n1/6bk/4Q1pp/8/pP6/P3BN2/5PPP/2R3K1 b - - 0 31",
+    "actual": "3q2n1/6bk/4r1pp/8/pP6/P3BN1P/2Q2PP1/2R3K1 w - - 0 31"
+  },
+  "checks": [
+    "full game legal",
+    "black rook d6 attacks pawn e6",
+    "30.Qc4 protects e6 and conditional recapture sequence legal"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}
