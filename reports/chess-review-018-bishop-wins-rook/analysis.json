@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-19",
+  "game_url": "https://www.chess.com/game/live/190120249674",
+  "scope": "11...Bxe5 through 12...Bxa1",
+  "positions": {
+    "before": "r1b1k2r/pppp1ppp/4qn2/4b3/3Q4/1P6/P1P2PPP/RNB2RK1 w kq - 0 12",
+    "open": "r1b1k2r/pppp1ppp/4qn2/4b3/Q7/1P6/P1P2PPP/RNB2RK1 b kq - 1 12",
+    "capture": "r1b1k2r/pppp1ppp/4qn2/8/Q7/1P6/P1P2PPP/bNB2RK1 w kq - 0 13"
+  },
+  "checks": [
+    "full game legal",
+    "bishop e5 attacks queen d4 but not rook a1 before move",
+    "bishop e5 attacks rook a1 after 12.Qa4"
+  ],
+  "validation": "python-chess 1.11.2; no engine evaluation"
+}

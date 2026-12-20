@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-018-bishop-wins-rook",
+      "title": "체스 대국 복기 18 — 상대 퀸이 이동하자 비숍으로 룩을 잡았다",
+      "summary": "퀸이 이동한 뒤 흑 비숍으로 백 룩을 잡은 장면을 살펴봅니다.",
+      "date": "2026-12-20",
+      "path": "./reports/chess-review-018-bishop-wins-rook/"
+    },
+    {
       "slug": "chess-review-017-rook-attacks-pawn",
       "title": "체스 대국 복기 17 — 룩이 공격하던 폰을 지키지 못했다",
       "summary": "흑 룩에게 공격받던 폰을 잃은 장면과 퀸으로 지키는 대안을 살펴봅니다.",
