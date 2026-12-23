@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-019-knight-takes-queen",
+      "title": "체스 대국 복기 19 — 나이트의 공격을 놓쳐 퀸을 잃었다",
+      "summary": "상대 나이트가 퀸을 공격한 장면을 살펴봅니다.",
+      "date": "2026-12-23",
+      "path": "./reports/chess-review-019-knight-takes-queen/"
+    },
+    {
       "slug": "chess-review-018-bishop-wins-rook",
       "title": "체스 대국 복기 18 — 상대 퀸이 이동하자 비숍으로 룩을 잡았다",
       "summary": "퀸이 이동한 뒤 흑 비숍으로 백 룩을 잡은 장면을 살펴봅니다.",
