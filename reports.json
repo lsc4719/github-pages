@@ -1,6 +1,13 @@
 {
   "reports": [
     {
+      "slug": "chess-review-020-bishop-captures-knight",
+      "title": "체스 대국 복기 20 — 나이트를 옮긴 칸을 비숍이 지키고 있었다",
+      "summary": "나이트를 옮긴 직후 상대 비숍에게 잡힌 장면을 살펴봅니다.",
+      "date": "2026-12-24",
+      "path": "./reports/chess-review-020-bishop-captures-knight/"
+    },
+    {
       "slug": "chess-review-019-knight-takes-queen",
       "title": "체스 대국 복기 19 — 나이트의 공격을 놓쳐 퀸을 잃었다",
       "summary": "상대 나이트가 퀸을 공격한 장면을 살펴봅니다.",

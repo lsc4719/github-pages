@@ -1,0 +1,11 @@
+{
+  "game_id": "190548226050",
+  "actual_moves": [
+    "21...Bc5",
+    "22.Nf5",
+    "22...Bxf5"
+  ],
+  "before_fen": "r6r/3b1kpp/p4p2/2bp1N2/2p2B2/P6P/1PP2PP1/R3R1K1 b - - 2 22",
+  "after_fen": "r6r/5kpp/p4p2/2bp1b2/2p2B2/P6P/1PP2PP1/R3R1K1 w - - 0 23",
+  "engine": null
+}
